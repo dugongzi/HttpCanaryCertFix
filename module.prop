@@ -1,6 +1,6 @@
-id=httpcanary_ca
-name=httpcanary_ca
-version=v1.0
-versionCode=10
-author=lhs
-description=httpcanary_ca
+id=httpcanary_cert_fix
+name=HttpCanaryCertFix
+version=v1.5
+versionCode=15
+author=挽风
+description=全网同名挽风的技术教程
